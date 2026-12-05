@@ -1,0 +1,5 @@
+ titre : L’ONEE sécurise une levée de fonds de 250 M € auprès de la BERD
+description : L’Office National de l’Électricité et de l’Eau Potable (ONEE) a signé avec la Banque Européenne pour la Reconstruction et le Développement (BERD) une lettre d’intention portant sur la mise en place d’un nouveau programme de financement de 250 millions d’euros
+
+
+categorie : economie

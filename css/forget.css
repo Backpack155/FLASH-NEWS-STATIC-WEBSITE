@@ -1,0 +1,697 @@
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+
+
+
+
+.bbh-bartle-regular{
+
+    font-family:"BBH Bartle", sans-serif;
+
+}
+
+
+
+
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+
+
+
+
+
+
+/* LOGO ANIMATION */
+
+
+.Squarelogo{
+
+    background:white;
+
+    color:black;
+
+    padding:5px;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+}
+
+
+
+
+.Squarelogo:nth-child(odd){
+
+
+    background-color:white;
+
+    color:black;
+
+
+    animation-name:oddColor;
+
+    animation-duration:2s;
+
+    animation-iteration-count:infinite;
+
+}
+
+
+
+
+.Squarelogo:nth-child(even){
+
+
+    animation-name:evenColor;
+
+    animation-duration:2s;
+
+    animation-iteration-count:infinite;
+
+}
+
+
+
+
+
+
+@keyframes oddColor{
+
+
+    0%{
+
+        background:white;
+
+        color:black;
+
+    }
+
+
+
+    50%{
+
+        background:black;
+
+        color:white;
+
+    }
+
+
+
+    100%{
+
+        background:white;
+
+        color:black;
+
+    }
+
+
+}
+
+
+
+
+
+
+@keyframes evenColor{
+
+
+    0%{
+
+        background:black;
+
+        color:white;
+
+    }
+
+
+
+    50%{
+
+        background:white;
+
+        color:black;
+
+    }
+
+
+
+    100%{
+
+        background:black;
+
+        color:white;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+/* HEADER */
+
+
+
+header{
+
+    background:black;
+
+    padding:15px;
+
+}
+
+
+
+
+.LOGO{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+
+
+
+.News-logo{
+
+    color:white;
+
+    font-size:40px;
+
+}
+
+
+
+
+.account{
+
+    margin-left:auto;
+
+}
+
+
+
+
+.log-reg{
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:center;
+
+}
+
+
+
+
+.register a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+.log-in{
+
+    background:white;
+
+    padding:10px 15px;
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+.log-in a{
+
+    color:black;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+
+
+
+
+/* NAVBAR */
+
+
+.Nav-part{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    padding:20px;
+
+    background:#f5f5f5;
+
+}
+
+
+
+
+
+.Nav-part a{
+
+    text-decoration:none;
+
+    color:black;
+
+    font-size:18px;
+
+}
+
+
+
+
+
+
+
+
+
+/* FORGET PASSWORD */
+
+
+
+.login-section{
+
+    height:80vh;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+
+
+
+.login-card{
+
+    width:450px;
+
+
+    padding:30px;
+
+
+    border:1px solid #ccc;
+
+    border-radius:15px;
+
+}
+
+
+
+
+
+
+
+.login-card h2{
+
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+
+
+.login-card p{
+
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    line-height:1.5;
+
+}
+
+
+
+
+
+
+
+
+form{
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    gap:10px;
+
+}
+
+
+
+
+
+
+
+label{
+
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+
+
+
+.input-box{
+
+
+    height:45px;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    border:1px solid #ccc;
+
+
+    border-radius:8px;
+
+
+    padding:0 10px;
+
+
+}
+
+
+
+
+
+
+
+.input-box i{
+
+
+    margin-right:10px;
+
+
+    color:black;
+
+}
+
+
+
+
+
+
+
+
+.input{
+
+
+    width:100%;
+
+
+    height:100%;
+
+
+    border:none;
+
+
+    outline:none;
+
+
+    font-size:15px;
+
+}
+
+
+
+
+
+
+
+
+
+
+.btn-login{
+
+
+    height:45px;
+
+
+    background:black;
+
+
+    color:white;
+
+
+    border:none;
+
+
+    border-radius:8px;
+
+
+    cursor:pointer;
+
+
+    font-size:16px;
+
+
+    margin-top:10px;
+
+}
+
+
+
+
+
+
+
+.login-card a{
+
+
+    display:block;
+
+
+    text-align:center;
+
+
+    margin-top:20px;
+
+
+    color:black;
+
+
+    text-decoration:none;
+
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+
+
+
+
+
+/* TELEPHONE */
+
+
+@media(max-width:600px){
+
+
+
+    .login-section{
+
+
+        height:auto;
+
+
+        padding:40px 15px;
+
+    }
+
+
+
+
+
+
+    .login-card{
+
+
+        width:100%;
+
+
+        padding:20px;
+
+    }
+
+
+
+
+
+
+    .LOGO{
+
+
+        flex-wrap:wrap;
+
+    }
+
+
+
+
+
+
+    .News-logo{
+
+
+        font-size:30px;
+
+    }
+
+
+
+
+
+
+    .Squarelogo{
+
+
+        font-size:22px;
+
+    }
+
+
+
+
+
+
+
+    .account{
+
+
+        width:100%;
+
+
+        margin-left:0;
+
+    }
+
+
+
+
+
+
+
+    .log-reg{
+
+
+        justify-content:center;
+
+    }
+
+
+
+
+
+
+
+    .Nav-part{
+
+
+        flex-direction:row;
+
+
+        gap:15px;
+
+
+        text-align:center;
+
+    }
+
+
+
+
+
+
+
+    .Nav-part a{
+
+
+        font-size:16px;
+
+    }
+
+
+
+}

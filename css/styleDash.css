@@ -1,0 +1,355 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bbh-bartle-regular {
+    font-family: "BBH Bartle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+body{
+    width: 100%;
+}
+.ALL{
+    display: flex;
+    flex: 4;
+}
+.Aside-part{
+    border: 1px solid black;
+    flex: 1;
+    background-image: linear-gradient(to left top,rgba(0, 0, 0, 0.247),rgb(255, 255, 255));
+    
+}
+.Main-part{
+    width: 70%;
+    border: 1px solid black;
+}
+.LOGO {
+    background-color: black;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.Squarelogo{
+    font-size: 20px;
+}
+
+.Squarelogo:nth-child(odd) {
+    background-color: white;
+    color: black;
+    padding-left: 5px;
+    padding-right: 5px;
+    animation-name: oddColor;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+.Squarelogo:nth-child(even){
+    padding-left: 5px;
+    padding-right: 5px;
+    animation-name: evenColor;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes oddColor {
+    0% {
+        background-color: #FFF;
+        color: #000000;
+    }
+
+    50% {
+        background-color: #000000;
+        color: #FFF;
+    }
+
+    100% {
+        background-color: #FFF;
+        color: #000000;
+    }
+}
+
+@keyframes evenColor {
+    0% {
+        background-color: #000000;
+        color: #FFF;
+    }
+
+    50% {
+        background-color: #FFF;
+        color: #000000;
+    }
+
+    100% {
+        background-color: #000000;
+        color: #FFF;
+    }
+}
+.News-logo {
+    font-family: serif;
+    font-weight: 500;
+    font-size: 30px;
+    color: white
+}
+.Account-part{
+    display: flex;
+    justify-self:left ;
+}
+.User-Image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+    width: 100px;
+}
+.User-Image div{
+    border: 1px solid black;
+    border-radius: 50px;
+    width: 65px;
+    height: 70px;
+    background-image: url("../Dashboard/Basic_Ui_68.jpg");
+    background-size: 85px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.User-Info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.User-Info span{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.Status{
+    color: rgb(18, 187, 18);
+    font-size: 10px;
+}
+
+.Nav-part{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 30px;
+}
+.Nav-part ul{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.SEC-PART{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border: 1px solid black;
+    border-radius:20px ;
+    width: 350px;
+    height: 40px;
+}
+.SEC-PART .symbole{
+    margin: 10px;
+    font-size: 20px;
+
+}
+.SEC-PART .title{
+    font-family: "BBH BARTLE";
+    font-size: 10px;
+
+}
+.SEC-PART nav a{
+    color: black;
+    text-decoration: none;
+}
+.hov :hover{
+    color: #FFF;
+}
+
+.active{
+    color: white;
+    background-color: #000000;
+}
+.SEC-PART:hover{
+    color: #FFF;
+    background-color: #000000;
+}
+.Desconnect i{
+    font-size: 20px;
+}
+.Desconnect{
+    font-size: 10px;
+    margin-left: 10px;
+    font-family: "BBH BARTLE";
+
+}
+.Desconnect a{
+    color: #000000;
+    text-decoration: none;
+}
+.Main-part{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+.Search form button{
+    position: relative;
+    left: 27px;
+    border: none;
+    background-color: #FFF;
+}
+.Search form input{
+    border-radius: 20px;
+    padding-left:30px ;
+    width: 200px;
+    height: 30px;
+}
+.Statistiques-simple{
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+    
+}
+.type{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 10px;
+    flex: 1;
+
+}
+.icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+.odd{
+    color: #FFF;
+    background-color: #000000;
+
+}
+.Article,
+.Utilisateurs,
+.Commentaires,
+.Visites{
+    width: 120px;
+    height: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.Article span,
+.Utilisateurs span,
+.Commentaires span,
+.Visites span{
+    font-size: 15px;
+    font-family: "BBH BARTLE";
+}
+.Article p,
+.Utilisateurs p,
+.Commentaires p,
+.Visites p{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bolder;
+    line-height: 1.5;
+}
+.Utilisateurs, .Visites{
+    background-color: #000000;
+    border-radius: 15px;
+}
+.Utilisateurs span, .Utilisateurs p,.Visites span, .Visites p{
+    color: #FFF;
+}
+.Statistiques-complex{
+    display: flex;
+}
+
+
+.Gestion-Articles table{
+    border: 1px solid black;
+    align-items: center;
+    justify-content: center;
+    width: 825px;
+    height: 230px;
+}
+.row th{
+    font-family: "BBH BARTLE";
+}
+.row td{
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    width: 200px;
+    height: 30px;
+
+}
+@media screen and (max-width:480px) and (orientation: portrait){
+    .ALL{
+        flex-direction: column;
+    }
+    .Aside-part{
+        padding-bottom:20px ;
+        margin-bottom: 10px;
+    }
+    .LOGO{
+        justify-content: center;
+    }
+    .Account-part{
+        flex-direction: column;
+        justify-self: center;
+    }
+    .User-Info{
+        padding: 0;
+        align-items: center;
+    }
+    .Nav-part{
+        align-items: center;
+    }
+    .SEC-PART{
+        justify-content: center;
+    }
+    .Main-part{
+        width: 480px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .Search form input{
+        width: 200px;
+        height: 40px;
+    }
+    .Statistiques-simple{
+        position: relative;
+        left: 10px;
+        flex-direction: column;
+    }
+    .Statistiques-complex{
+        display: flex;
+        flex-wrap: wrap;
+    
+    }
+    .Pie-chart{
+        margin: auto;
+    }
+    .Gestion-Articles table{
+        width: 100%;
+    }
+    .row th{
+        font-size: 10px;
+    }
+    
+
+
+
+
+}
